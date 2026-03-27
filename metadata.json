@@ -1,0 +1,5 @@
+{
+  "name": "PC Remote Starter",
+  "description": "Um aplicativo para ligar o PC remotamente usando Wake-on-LAN e um servidor relay.",
+  "requestFramePermissions": []
+}
